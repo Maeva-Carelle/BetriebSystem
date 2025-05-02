@@ -1,0 +1,715 @@
+Stack limit: 8192 KB
+Heap (data) limit: 18014398509481983 KB
+======================
+[After funcMem allocation]
+User CPU time: 0.063406 sec
+System CPU time: 0.431164 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 0
+Stack size approx: 96 bytes
+[Inside funcRec]
+User CPU time: 0.063583 sec
+System CPU time: 0.43237 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 100
+Stack size approx: 11296 bytes
+[Inside funcRec]
+User CPU time: 0.063589 sec
+System CPU time: 0.43241 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 200
+Stack size approx: 22496 bytes
+[Inside funcRec]
+User CPU time: 0.063592 sec
+System CPU time: 0.432429 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 300
+Stack size approx: 33696 bytes
+[Inside funcRec]
+User CPU time: 0.063595 sec
+System CPU time: 0.432449 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 400
+Stack size approx: 44896 bytes
+[Inside funcRec]
+User CPU time: 0.063598 sec
+System CPU time: 0.432469 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 500
+Stack size approx: 56096 bytes
+[Inside funcRec]
+User CPU time: 0.063601 sec
+System CPU time: 0.432489 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 600
+Stack size approx: 67296 bytes
+[Inside funcRec]
+User CPU time: 0.063604 sec
+System CPU time: 0.432509 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 700
+Stack size approx: 78496 bytes
+[Inside funcRec]
+User CPU time: 0.063607 sec
+System CPU time: 0.432529 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 800
+Stack size approx: 89696 bytes
+[Inside funcRec]
+User CPU time: 0.06361 sec
+System CPU time: 0.43255 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 900
+Stack size approx: 100896 bytes
+[Inside funcRec]
+User CPU time: 0.063613 sec
+System CPU time: 0.43257 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 1000
+Stack size approx: 112096 bytes
+[Inside funcRec]
+User CPU time: 0.063616 sec
+System CPU time: 0.432588 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 1100
+Stack size approx: 123296 bytes
+[Inside funcRec]
+User CPU time: 0.063618 sec
+System CPU time: 0.432608 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 1200
+Stack size approx: 134496 bytes
+[Inside funcRec]
+User CPU time: 0.063622 sec
+System CPU time: 0.432633 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 1300
+Stack size approx: 145696 bytes
+[Inside funcRec]
+User CPU time: 0.063625 sec
+System CPU time: 0.432654 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 1400
+Stack size approx: 156896 bytes
+[Inside funcRec]
+User CPU time: 0.063628 sec
+System CPU time: 0.432675 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 1500
+Stack size approx: 168096 bytes
+[Inside funcRec]
+User CPU time: 0.063632 sec
+System CPU time: 0.432698 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 1600
+Stack size approx: 179296 bytes
+[Inside funcRec]
+User CPU time: 0.063636 sec
+System CPU time: 0.432724 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 1700
+Stack size approx: 190496 bytes
+[Inside funcRec]
+User CPU time: 0.063639 sec
+System CPU time: 0.432745 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 1800
+Stack size approx: 201696 bytes
+[Inside funcRec]
+User CPU time: 0.063642 sec
+System CPU time: 0.432765 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 1900
+Stack size approx: 212896 bytes
+[Inside funcRec]
+User CPU time: 0.063646 sec
+System CPU time: 0.432797 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 2000
+Stack size approx: 224096 bytes
+[Inside funcRec]
+User CPU time: 0.06365 sec
+System CPU time: 0.432821 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 2100
+Stack size approx: 235296 bytes
+[Inside funcRec]
+User CPU time: 0.063653 sec
+System CPU time: 0.432843 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 2200
+Stack size approx: 246496 bytes
+[Inside funcRec]
+User CPU time: 0.063657 sec
+System CPU time: 0.432871 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 2300
+Stack size approx: 257696 bytes
+[Inside funcRec]
+User CPU time: 0.063661 sec
+System CPU time: 0.432895 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 2400
+Stack size approx: 268896 bytes
+[Inside funcRec]
+User CPU time: 0.063664 sec
+System CPU time: 0.43292 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 2500
+Stack size approx: 280096 bytes
+[Inside funcRec]
+User CPU time: 0.063668 sec
+System CPU time: 0.432942 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 2600
+Stack size approx: 291296 bytes
+[Inside funcRec]
+User CPU time: 0.063671 sec
+System CPU time: 0.432965 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 2700
+Stack size approx: 302496 bytes
+[Inside funcRec]
+User CPU time: 0.063674 sec
+System CPU time: 0.432988 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 2800
+Stack size approx: 313696 bytes
+[Inside funcRec]
+User CPU time: 0.063678 sec
+System CPU time: 0.433013 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 2900
+Stack size approx: 324896 bytes
+[Inside funcRec]
+User CPU time: 0.063681 sec
+System CPU time: 0.433034 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 3000
+Stack size approx: 336096 bytes
+[Inside funcRec]
+User CPU time: 0.063685 sec
+System CPU time: 0.433058 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 3100
+Stack size approx: 347296 bytes
+[Inside funcRec]
+User CPU time: 0.063688 sec
+System CPU time: 0.433081 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 3200
+Stack size approx: 358496 bytes
+[Inside funcRec]
+User CPU time: 0.063691 sec
+System CPU time: 0.433103 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 3300
+Stack size approx: 369696 bytes
+[Inside funcRec]
+User CPU time: 0.063695 sec
+System CPU time: 0.433128 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 3400
+Stack size approx: 380896 bytes
+[Inside funcRec]
+User CPU time: 0.063698 sec
+System CPU time: 0.433152 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 3500
+Stack size approx: 392096 bytes
+[Inside funcRec]
+User CPU time: 0.063702 sec
+System CPU time: 0.433175 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 3600
+Stack size approx: 403296 bytes
+[Inside funcRec]
+User CPU time: 0.063705 sec
+System CPU time: 0.433196 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 3700
+Stack size approx: 414496 bytes
+[Inside funcRec]
+User CPU time: 0.063708 sec
+System CPU time: 0.433219 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 3800
+Stack size approx: 425696 bytes
+[Inside funcRec]
+User CPU time: 0.063712 sec
+System CPU time: 0.433243 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 3900
+Stack size approx: 436896 bytes
+[Inside funcRec]
+User CPU time: 0.063716 sec
+System CPU time: 0.433269 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 4000
+Stack size approx: 448096 bytes
+[Inside funcRec]
+User CPU time: 0.063721 sec
+System CPU time: 0.433303 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 4100
+Stack size approx: 459296 bytes
+[Inside funcRec]
+User CPU time: 0.063724 sec
+System CPU time: 0.433327 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 4200
+Stack size approx: 470496 bytes
+[Inside funcRec]
+User CPU time: 0.063728 sec
+System CPU time: 0.43335 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 4300
+Stack size approx: 481696 bytes
+[Inside funcRec]
+User CPU time: 0.063731 sec
+System CPU time: 0.433374 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 4400
+Stack size approx: 492896 bytes
+[Inside funcRec]
+User CPU time: 0.063734 sec
+System CPU time: 0.433397 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 4500
+Stack size approx: 504096 bytes
+[Inside funcRec]
+User CPU time: 0.063738 sec
+System CPU time: 0.433421 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 4600
+Stack size approx: 515296 bytes
+[Inside funcRec]
+User CPU time: 0.063741 sec
+System CPU time: 0.433444 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 4700
+Stack size approx: 526496 bytes
+[Inside funcRec]
+User CPU time: 0.063744 sec
+System CPU time: 0.433465 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 4800
+Stack size approx: 537696 bytes
+[Inside funcRec]
+User CPU time: 0.063748 sec
+System CPU time: 0.43349 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 4900
+Stack size approx: 548896 bytes
+[Inside funcRec]
+User CPU time: 0.06376 sec
+System CPU time: 0.433572 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 5000
+Stack size approx: 560096 bytes
+[Inside funcRec]
+User CPU time: 0.063764 sec
+System CPU time: 0.433599 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 5100
+Stack size approx: 571296 bytes
+[Inside funcRec]
+User CPU time: 0.063767 sec
+System CPU time: 0.433621 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 5200
+Stack size approx: 582496 bytes
+[Inside funcRec]
+User CPU time: 0.063771 sec
+System CPU time: 0.433645 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 5300
+Stack size approx: 593696 bytes
+[Inside funcRec]
+User CPU time: 0.063775 sec
+System CPU time: 0.43367 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 5400
+Stack size approx: 604896 bytes
+[Inside funcRec]
+User CPU time: 0.063778 sec
+System CPU time: 0.433694 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 5500
+Stack size approx: 616096 bytes
+[Inside funcRec]
+User CPU time: 0.063782 sec
+System CPU time: 0.433718 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 5600
+Stack size approx: 627296 bytes
+[Inside funcRec]
+User CPU time: 0.063785 sec
+System CPU time: 0.433743 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 5700
+Stack size approx: 638496 bytes
+[Inside funcRec]
+User CPU time: 0.063789 sec
+System CPU time: 0.433768 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 5800
+Stack size approx: 649696 bytes
+[Inside funcRec]
+User CPU time: 0.063793 sec
+System CPU time: 0.433792 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 5900
+Stack size approx: 660896 bytes
+[Inside funcRec]
+User CPU time: 0.063796 sec
+System CPU time: 0.433814 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 6000
+Stack size approx: 672096 bytes
+[Inside funcRec]
+User CPU time: 0.063801 sec
+System CPU time: 0.433852 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 6100
+Stack size approx: 683296 bytes
+[Inside funcRec]
+User CPU time: 0.063805 sec
+System CPU time: 0.433878 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 6200
+Stack size approx: 694496 bytes
+[Inside funcRec]
+User CPU time: 0.063808 sec
+System CPU time: 0.4339 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 6300
+Stack size approx: 705696 bytes
+[Inside funcRec]
+User CPU time: 0.063812 sec
+System CPU time: 0.433922 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 6400
+Stack size approx: 716896 bytes
+[Inside funcRec]
+User CPU time: 0.063815 sec
+System CPU time: 0.433948 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 6500
+Stack size approx: 728096 bytes
+[Inside funcRec]
+User CPU time: 0.063819 sec
+System CPU time: 0.433974 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 6600
+Stack size approx: 739296 bytes
+[Inside funcRec]
+User CPU time: 0.063823 sec
+System CPU time: 0.433996 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 6700
+Stack size approx: 750496 bytes
+[Inside funcRec]
+User CPU time: 0.063826 sec
+System CPU time: 0.434019 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 6800
+Stack size approx: 761696 bytes
+[Inside funcRec]
+User CPU time: 0.06383 sec
+System CPU time: 0.434045 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 6900
+Stack size approx: 772896 bytes
+[Inside funcRec]
+User CPU time: 0.063833 sec
+System CPU time: 0.434071 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 7000
+Stack size approx: 784096 bytes
+[Inside funcRec]
+User CPU time: 0.063837 sec
+System CPU time: 0.434094 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 7100
+Stack size approx: 795296 bytes
+[Inside funcRec]
+User CPU time: 0.063841 sec
+System CPU time: 0.43412 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 7200
+Stack size approx: 806496 bytes
+[Inside funcRec]
+User CPU time: 0.063844 sec
+System CPU time: 0.434144 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 7300
+Stack size approx: 817696 bytes
+[Inside funcRec]
+User CPU time: 0.063848 sec
+System CPU time: 0.434167 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 7400
+Stack size approx: 828896 bytes
+[Inside funcRec]
+User CPU time: 0.063851 sec
+System CPU time: 0.434188 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 7500
+Stack size approx: 840096 bytes
+[Inside funcRec]
+User CPU time: 0.063854 sec
+System CPU time: 0.434212 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 7600
+Stack size approx: 851296 bytes
+[Inside funcRec]
+User CPU time: 0.063858 sec
+System CPU time: 0.434237 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 7700
+Stack size approx: 862496 bytes
+[Inside funcRec]
+User CPU time: 0.063861 sec
+System CPU time: 0.43426 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 7800
+Stack size approx: 873696 bytes
+[Inside funcRec]
+User CPU time: 0.063864 sec
+System CPU time: 0.434281 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 7900
+Stack size approx: 884896 bytes
+[Inside funcRec]
+User CPU time: 0.063868 sec
+System CPU time: 0.434305 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 8000
+Stack size approx: 896096 bytes
+[Inside funcRec]
+User CPU time: 0.063873 sec
+System CPU time: 0.434337 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 8100
+Stack size approx: 907296 bytes
+[Inside funcRec]
+User CPU time: 0.063876 sec
+System CPU time: 0.434358 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 8200
+Stack size approx: 918496 bytes
+[Inside funcRec]
+User CPU time: 0.063879 sec
+System CPU time: 0.434383 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 8300
+Stack size approx: 929696 bytes
+[Inside funcRec]
+User CPU time: 0.063883 sec
+System CPU time: 0.434407 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 8400
+Stack size approx: 940896 bytes
+[Inside funcRec]
+User CPU time: 0.063886 sec
+System CPU time: 0.434431 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 8500
+Stack size approx: 952096 bytes
+[Inside funcRec]
+User CPU time: 0.06389 sec
+System CPU time: 0.434452 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 8600
+Stack size approx: 963296 bytes
+[Inside funcRec]
+User CPU time: 0.063893 sec
+System CPU time: 0.434475 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 8700
+Stack size approx: 974496 bytes
+[Inside funcRec]
+User CPU time: 0.063897 sec
+System CPU time: 0.4345 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 8800
+Stack size approx: 985696 bytes
+[Inside funcRec]
+User CPU time: 0.0639 sec
+System CPU time: 0.434525 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 8900
+Stack size approx: 996896 bytes
+[Inside funcRec]
+User CPU time: 0.063904 sec
+System CPU time: 0.434547 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 9000
+Stack size approx: 1008096 bytes
+[Inside funcRec]
+User CPU time: 0.063907 sec
+System CPU time: 0.43457 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 9100
+Stack size approx: 1019296 bytes
+[Inside funcRec]
+User CPU time: 0.06391 sec
+System CPU time: 0.434594 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 9200
+Stack size approx: 1030496 bytes
+[Inside funcRec]
+User CPU time: 0.063914 sec
+System CPU time: 0.43462 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 9300
+Stack size approx: 1041696 bytes
+[Inside funcRec]
+User CPU time: 0.063917 sec
+System CPU time: 0.434642 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 9400
+Stack size approx: 1052896 bytes
+[Inside funcRec]
+User CPU time: 0.063921 sec
+System CPU time: 0.434666 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 9500
+Stack size approx: 1064096 bytes
+[Inside funcRec]
+User CPU time: 0.063924 sec
+System CPU time: 0.434689 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 9600
+Stack size approx: 1075296 bytes
+[Inside funcRec]
+User CPU time: 0.063928 sec
+System CPU time: 0.434711 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 9700
+Stack size approx: 1086496 bytes
+[Inside funcRec]
+User CPU time: 0.063931 sec
+System CPU time: 0.434737 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 9800
+Stack size approx: 1097696 bytes
+[Inside funcRec]
+User CPU time: 0.063935 sec
+System CPU time: 0.434764 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 9900
+Stack size approx: 1108896 bytes
+[Inside funcRec]
+User CPU time: 0.063939 sec
+System CPU time: 0.43479 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
+Recursion depth: 10000
+Stack size approx: 1120096 bytes
+[Inside funcRec]
+User CPU time: 0.063943 sec
+System CPU time: 0.434813 sec
+Max resident set size: 394016 KB (Linux-specific)
+----------------------
