@@ -9,7 +9,7 @@
 using namespace std;
 
 
-vector<pid_t> background_pids;
+vector<pid_t> background_pids;//liste der hintergrundprozess id
 
 //Anzeigen hintergrundprozesse
 void printBackgroundPIDs() {
@@ -20,15 +20,15 @@ void printBackgroundPIDs() {
     cout << "]" << endl;
 }
 
-
+//entfernt beendete prozesse aus der hintergrundliste
 void cleanupBackgroundProcesses() {
     for (size_t i = 0; i < background_pids.size(); ) {
         int status;
-        pid_t result = waitpid(background_pids[i], &status, WNOHANG);
-        if (result > 0) {
+        pid_t result = waitpid(background_pids[i], &status, WNOHANG);//pas blocker ,controle si le prozess est fini
+        if (result > 0) {//le processus est fini,supprimer de la liste
             background_pids.erase(background_pids.begin() + i);
         } else {
-            ++i;
+            ++i;//au processus suivant
         }
     }
 }
@@ -38,7 +38,7 @@ int main() {
     string line;
 
     while (true) {
-        cleanupBackgroundProcesses();
+        cleanupBackgroundProcesses();//hintergrung alte rangee
 
         cout << "myshell> ";
         getline(cin, line);
@@ -61,11 +61,11 @@ int main() {
         vector<string> tokens;
         istringstream iss(line);
         string token;
-        bool background = false;
+        bool background = false;//wird true wenn man & eingegeben hat
 
         while (iss >> token) {
             if (token == "&") {
-                background = true;
+                background = true;//hintergrungausführung aktivieren
             } else {
                 tokens.push_back(token);
             }
