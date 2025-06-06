@@ -1,0 +1,2 @@
+- Wo ist die Dokumentation?
+    - Die Datei "resultat.txt" ist keine Dikumentation :-(
