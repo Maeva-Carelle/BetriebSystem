@@ -1,0 +1,1 @@
+- Doku in PDF- und nicht in ODT-Format !!!!
